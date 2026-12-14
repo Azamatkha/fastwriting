@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tezyozamiz.uz/sitemap.xml
